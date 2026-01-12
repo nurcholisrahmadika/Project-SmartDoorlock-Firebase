@@ -1,0 +1,1404 @@
+{
+  "DaftarPengguna": {
+    "045A1D0AF55F80": {
+      "Angkatan": "-",
+      "NamaPengguna": "pak murhadi kartu",
+      "Nim": "-"
+    },
+    "064EDA05": {
+      "Angkatan": "2023",
+      "NamaPengguna": "R. W. Apriyani",
+      "Nim": "232520104"
+    },
+    "0E28DC05": {
+      "Angkatan": "2021",
+      "NamaPengguna": "Cholis",
+      "Nim": "212520022"
+    },
+    "23FBD805": {
+      "Angkatan": "2023",
+      "NamaPengguna": "S. A. Radifa",
+      "Nim": "232520002"
+    },
+    "2AEBD805": {
+      "Angkatan": "2024",
+      "NamaPengguna": "W. I. Hasan",
+      "Nim": "242520037"
+    },
+    "3934D805": {
+      "Angkatan": "2024",
+      "NamaPengguna": "Bimo Putra L.",
+      "Nim": "242520105"
+    },
+    "4944D805": {
+      "Angkatan": "2023",
+      "NamaPengguna": "N. S. Zahrah",
+      "Nim": "232520052"
+    },
+    "4A0C6E05": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Murhadi",
+      "Nim": "-"
+    },
+    "4AFBD805": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Hanifatus S.",
+      "Nim": "-"
+    },
+    "4ED7D805": {
+      "Angkatan": "2023",
+      "NamaPengguna": "Dhaneswari R.",
+      "Nim": "232520095"
+    },
+    "5602D805": {
+      "Angkatan": "2023",
+      "NamaPengguna": "F. Nurrohmah",
+      "Nim": "232520053"
+    },
+    "6D81DB05": {
+      "Angkatan": "2023",
+      "NamaPengguna": "Nur Istiqoma W.",
+      "Nim": "232520108"
+    },
+    "6DACDB05": {
+      "Angkatan": "2022",
+      "NamaPengguna": "Alhambra F.",
+      "Nim": "222520090"
+    },
+    "7341DD2C": {
+      "Angkatan": "-",
+      "NamaPengguna": "ADMIN",
+      "Nim": "-"
+    },
+    "7C13D905": {
+      "Angkatan": "2022",
+      "NamaPengguna": "R. D. Salma",
+      "Nim": "222520038"
+    },
+    "8947DA05": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Ike Yunia. P",
+      "Nim": "-"
+    },
+    "8E04D705": {
+      "Angkatan": "2022",
+      "NamaPengguna": "Puji Pangestu",
+      "Nim": "222520082"
+    },
+    "8F8ECE1F": {
+      "Angkatan": "-",
+      "NamaPengguna": "ADMIN",
+      "Nim": "-"
+    },
+    "9B49DA05": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Dewi C.",
+      "Nim": "-"
+    },
+    "9DBFDA05": {
+      "Angkatan": "2023",
+      "NamaPengguna": "Ratri K.",
+      "Nim": "232520048"
+    },
+    "9E37D805": {
+      "Angkatan": "2023",
+      "NamaPengguna": "Atini Saida",
+      "Nim": "232520106"
+    },
+    "A149D805": {
+      "Angkatan": "2023",
+      "NamaPengguna": "Dewi Nur’aini",
+      "Nim": "232520112"
+    },
+    "A589D805": {
+      "Angkatan": "2023",
+      "NamaPengguna": "W. D. Ridhani",
+      "Nim": "232520094"
+    },
+    "ACFCDA05": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Wahju. T. S.",
+      "Nim": "-"
+    },
+    "B2EAD705": {
+      "Angkatan": "2024",
+      "NamaPengguna": "R. S. Ersananda",
+      "Nim": "242520086"
+    },
+    "C780A904": {
+      "Angkatan": "-",
+      "NamaPengguna": "ADMIN",
+      "Nim": "-"
+    },
+    "CD85D805": {
+      "Angkatan": "2024",
+      "NamaPengguna": "Y. A. Saputra",
+      "Nim": "242520070"
+    },
+    "E51BD805": {
+      "Angkatan": "2023",
+      "NamaPengguna": "Nabilah I. S.",
+      "Nim": "232520135"
+    },
+    "FCA5D705": {
+      "Angkatan": "2024",
+      "NamaPengguna": "F. A. Maulana",
+      "Nim": "242520126"
+    },
+    "FCD9D905": {
+      "Angkatan": "2022",
+      "NamaPengguna": "W. A. Lestari",
+      "Nim": "222520091"
+    }
+  },
+  "RiwayatAkses": {
+    "2025-06-13_14-36-22": {
+      "Angkatan": 2021,
+      "NamaPengguna": "coba2",
+      "Nim": "212520023",
+      "UID": "7341DD2C",
+      "Waktu": "2025-06-13_14-36-22"
+    },
+    "2025-06-13_17-52-44": {
+      "NamaPengguna": " Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "332E0814",
+      "Waktu": "2025-06-13_17-52-44"
+    },
+    "2025-06-13_17-53-00": {
+      "NamaPengguna": " Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "0584B5D92CA100",
+      "Waktu": "2025-06-13_17-53-00"
+    },
+    "2025-06-13_20-35-39": {
+      "NamaPengguna": " Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-06-13_20-35-39"
+    },
+    "2025-06-13_20-35-47": {
+      "NamaPengguna": " Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "0584B5D92CA100",
+      "Waktu": "2025-06-13_20-35-47"
+    },
+    "2025-06-13_20-37-45": {
+      "NamaPengguna": " Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "0584B5D92CA100",
+      "Waktu": "2025-06-13_20-37-45"
+    },
+    "2025-06-13_20-38-02": {
+      "NamaPengguna": " Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-06-13_20-38-02"
+    },
+    "2025-06-13_20-38-10": {
+      "NamaPengguna": " Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-06-13_20-38-10"
+    },
+    "2025-06-13_20-38-19": {
+      "NamaPengguna": " Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-06-13_20-38-19"
+    },
+    "2025-07-14_21-09-29": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-14_21-09-29"
+    },
+    "2025-07-14_21-09-40": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-14_21-09-40"
+    },
+    "2025-07-14_21-10-17": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-14_21-10-17"
+    },
+    "2025-07-14_21-17-16": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-14_21-17-16"
+    },
+    "2025-07-15_00-30-58": {
+      "NamaPengguna": "nono",
+      "Nim": "212520022",
+      "UID": "332E0814",
+      "Waktu": "2025-07-15_00-30-58"
+    },
+    "2025-07-15_11-06-45": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-15_11-06-45"
+    },
+    "2025-07-15_12-20-08": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-15_12-20-08"
+    },
+    "2025-07-15_12-26-18": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-15_12-26-18"
+    },
+    "2025-07-15_12-26-38": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-15_12-26-38"
+    },
+    "2025-07-15_13-35-32": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-15_13-35-32"
+    },
+    "2025-07-15_13-35-47": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-15_13-35-47"
+    },
+    "2025-07-15_13-36-03": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-15_13-36-03"
+    },
+    "2025-07-15_13-37-19": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-15_13-37-19"
+    },
+    "2025-07-15_13-37-55": {
+      "NamaPengguna": "Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-15_13-37-55"
+    },
+    "2025-07-16_01-54-42": {
+      "NamaPengguna": "admin2",
+      "Nim": "22222222",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-16_01-54-42"
+    },
+    "2025-07-16_10-32-24": {
+      "NamaPengguna": " Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "0E28DC05",
+      "Waktu": "2025-07-16_10-32-24"
+    },
+    "2025-07-16_12-23-33": {
+      "NamaPengguna": " Pengguna Baru",
+      "Nim": "Nim Baru",
+      "UID": "0E28DC05",
+      "Waktu": "2025-07-16_12-23-33"
+    },
+    "2025-07-16_12-49-43": {
+      "NamaPengguna": "Pengguna Baru1",
+      "Nim": "Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-16_12-49-43"
+    },
+    "2025-07-16_12-50-47": {
+      "NamaPengguna": "Pengguna Baruuu25",
+      "Nim": "Nim Baru",
+      "UID": "4ED7D805",
+      "Waktu": "2025-07-16_12-50-47"
+    },
+    "2025-07-16_12-53-12": {
+      "NamaPengguna": "Pengguna Baruuu25",
+      "Nim": "Nim Baru",
+      "UID": "4ED7D805",
+      "Waktu": "2025-07-16_12-53-12"
+    },
+    "2025-07-17_20-00-42": {
+      "NamaPengguna": "coba",
+      "Nim": "00000000",
+      "UID": "0E28DC05",
+      "Waktu": "2025-07-17_20-00-42"
+    },
+    "2025-07-17_20-00-51": {
+      "NamaPengguna": "coba",
+      "Nim": "00000000",
+      "UID": "0E28DC05",
+      "Waktu": "2025-07-17_20-00-51"
+    },
+    "2025-07-17_20-01-06": {
+      "NamaPengguna": "coba",
+      "Nim": "00000000",
+      "UID": "0E28DC05",
+      "Waktu": "2025-07-17_20-01-06"
+    },
+    "2025-07-18_18-19-03": {
+      "NamaPengguna": "Pengguna Baru1",
+      "Nim": "Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-18_18-19-03"
+    },
+    "2025-07-18_18-19-13": {
+      "NamaPengguna": "Pengguna Baru1",
+      "Nim": "Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-18_18-19-13"
+    },
+    "2025-07-18_18-19-22": {
+      "NamaPengguna": "Pengguna Baru2",
+      "Nim": "Nim Baru",
+      "UID": "ACFCDA05",
+      "Waktu": "2025-07-18_18-19-22"
+    },
+    "2025-07-18_18-19-36": {
+      "NamaPengguna": "Pengguna Baru3",
+      "Nim": "Nim Baru",
+      "UID": "8947DA05",
+      "Waktu": "2025-07-18_18-19-36"
+    },
+    "2025-07-18_18-19-45": {
+      "NamaPengguna": "Pengguna Baru4",
+      "Nim": "Nim Baru",
+      "UID": "9B49DA05",
+      "Waktu": "2025-07-18_18-19-45"
+    },
+    "2025-07-18_18-20-15": {
+      "NamaPengguna": "Pengguna Baru2",
+      "Nim": "Nim Baru",
+      "UID": "ACFCDA05",
+      "Waktu": "2025-07-18_18-20-15"
+    },
+    "2025-07-18_18-20-35": {
+      "NamaPengguna": "Pengguna Baruu18",
+      "Nim": "Nim Baru",
+      "UID": "CD85D805",
+      "Waktu": "2025-07-18_18-20-35"
+    },
+    "2025-07-18_18-22-09": {
+      "NamaPengguna": "Pengguna Baruuu24",
+      "Nim": "Nim Baru",
+      "UID": "E51BD805",
+      "Waktu": "2025-07-18_18-22-09"
+    },
+    "2025-07-18_18-22-18": {
+      "NamaPengguna": "Pengguna Baruu19",
+      "Nim": "Nim Baru",
+      "UID": "9E37D805",
+      "Waktu": "2025-07-18_18-22-18"
+    },
+    "2025-07-18_18-22-27": {
+      "NamaPengguna": "Pengguna Baruuu25",
+      "Nim": "Nim Baru",
+      "UID": "4ED7D805",
+      "Waktu": "2025-07-18_18-22-27"
+    },
+    "2025-07-18_18-23-00": {
+      "NamaPengguna": "Pengguna Baruu18",
+      "Nim": "Nim Baru",
+      "UID": "CD85D805",
+      "Waktu": "2025-07-18_18-23-00"
+    },
+    "2025-07-24_21-45-21": {
+      "NamaPengguna": "Pengguna Baruuu23",
+      "Nim": "Nim Baru",
+      "UID": "2AEBD805",
+      "Waktu": "2025-07-24_21-45-21"
+    },
+    "2025-07-24_21-45-31": {
+      "NamaPengguna": "Pengguna Baru9",
+      "Nim": "Nim Baru",
+      "UID": "FCA5D705",
+      "Waktu": "2025-07-24_21-45-31"
+    },
+    "2025-07-24_21-46-14": {
+      "NamaPengguna": "Pengguna Baru9",
+      "Nim": "Nim Baru",
+      "UID": "FCA5D705",
+      "Waktu": "2025-07-24_21-46-14"
+    },
+    "2025-07-24_21-46-33": {
+      "NamaPengguna": "Pengguna Baruuu23",
+      "Nim": "Nim Baru",
+      "UID": "2AEBD805",
+      "Waktu": "2025-07-24_21-46-33"
+    },
+    "2025-07-24_21-49-01": {
+      "NamaPengguna": "Pengguna Baruuu23",
+      "Nim": "Nim Baru",
+      "UID": "2AEBD805",
+      "Waktu": "2025-07-24_21-49-01"
+    },
+    "2025-07-24_23-14-09": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-24_23-14-09"
+    },
+    "2025-07-24_23-14-53": {
+      "Angkatan": "1",
+      "NamaPengguna": "1",
+      "Nim": "1",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-24_23-14-53"
+    },
+    "2025-07-25_01-08-33": {
+      "Angkatan": "2021",
+      "NamaPengguna": "Admin",
+      "Nim": "212520022",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-07-25_01-08-33"
+    },
+    "2025-07-27_17-39-06": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_17-39-06"
+    },
+    "2025-07-27_17-39-44": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_17-39-44"
+    },
+    "2025-07-27_17-45-29": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_17-45-29"
+    },
+    "2025-07-27_17-45-46": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_17-45-46"
+    },
+    "2025-07-27_19-09-53": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "4ED7D805",
+      "Waktu": "2025-07-27_19-09-53"
+    },
+    "2025-07-27_19-10-42": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_19-10-42"
+    },
+    "2025-07-27_19-10-54": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_19-10-54"
+    },
+    "2025-07-27_19-11-41": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_19-11-41"
+    },
+    "2025-07-27_19-37-49": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_19-37-49"
+    },
+    "2025-07-27_19-38-36": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_19-38-36"
+    },
+    "2025-07-27_19-38-46": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_19-38-46"
+    },
+    "2025-07-27_19-39-47": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_19-39-47"
+    },
+    "2025-07-27_19-40-00": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_19-40-00"
+    },
+    "2025-07-27_19-40-16": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_19-40-16"
+    },
+    "2025-07-27_19-40-53": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_19-40-53"
+    },
+    "2025-07-27_19-42-45": {
+      "Angkatan": "2121",
+      "NamaPengguna": "qwerty",
+      "Nim": "11111",
+      "UID": "ACFCDA05",
+      "Waktu": "2025-07-27_19-42-45"
+    },
+    "2025-07-27_19-43-01": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_19-43-01"
+    },
+    "2025-07-27_19-43-48": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "C489DB05",
+      "Waktu": "2025-07-27_19-43-48"
+    },
+    "2025-07-29_10-44-49": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "6",
+      "Nim": "Input Nim Baru",
+      "UID": "6DACDB05",
+      "Waktu": "2025-07-29_10-44-49"
+    },
+    "2025-07-29_10-45-07": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "6",
+      "Nim": "Input Nim Baru",
+      "UID": "6DACDB05",
+      "Waktu": "2025-07-29_10-45-07"
+    },
+    "2025-07-29_10-45-34": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "6",
+      "Nim": "Input Nim Baru",
+      "UID": "6DACDB05",
+      "Waktu": "2025-07-29_10-45-34"
+    },
+    "2025-07-29_10-46-06": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A15",
+      "Nim": "Input Nim Baru",
+      "UID": "FCD9D905",
+      "Waktu": "2025-07-29_10-46-06"
+    },
+    "2025-07-29_10-46-45": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A15",
+      "Nim": "Input Nim Baru",
+      "UID": "FCD9D905",
+      "Waktu": "2025-07-29_10-46-45"
+    },
+    "2025-07-29_10-50-07": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A15",
+      "Nim": "Input Nim Baru",
+      "UID": "FCD9D905",
+      "Waktu": "2025-07-29_10-50-07"
+    },
+    "2025-07-29_10-50-20": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A15",
+      "Nim": "Input Nim Baru",
+      "UID": "FCD9D905",
+      "Waktu": "2025-07-29_10-50-20"
+    },
+    "2025-07-29_10-50-36": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A15",
+      "Nim": "Input Nim Baru",
+      "UID": "FCD9D905",
+      "Waktu": "2025-07-29_10-50-36"
+    },
+    "2025-07-29_10-51-40": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A15",
+      "Nim": "Input Nim Baru",
+      "UID": "FCD9D905",
+      "Waktu": "2025-07-29_10-51-40"
+    },
+    "2025-07-29_10-54-33": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "4ED7D805",
+      "Waktu": "2025-07-29_10-54-33"
+    },
+    "2025-07-29_10-55-14": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "E51BD805",
+      "Waktu": "2025-07-29_10-55-14"
+    },
+    "2025-07-29_10-55-32": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "E51BD805",
+      "Waktu": "2025-07-29_10-55-32"
+    },
+    "2025-07-29_10-55-45": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "4ED7D805",
+      "Waktu": "2025-07-29_10-55-45"
+    },
+    "2025-07-29_10-56-09": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "4ED7D805",
+      "Waktu": "2025-07-29_10-56-09"
+    },
+    "2025-07-29_10-56-58": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "4ED7D805",
+      "Waktu": "2025-07-29_10-56-58"
+    },
+    "2025-07-29_10-58-25": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "4ED7D805",
+      "Waktu": "2025-07-29_10-58-25"
+    },
+    "2025-07-29_10-58-40": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "E51BD805",
+      "Waktu": "2025-07-29_10-58-40"
+    },
+    "2025-07-29_10-59-31": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A23",
+      "Nim": "Input Nim Baru",
+      "UID": "2AEBD805",
+      "Waktu": "2025-07-29_10-59-31"
+    },
+    "2025-07-29_10-59-42": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A23",
+      "Nim": "Input Nim Baru",
+      "UID": "2AEBD805",
+      "Waktu": "2025-07-29_10-59-42"
+    },
+    "2025-07-29_11-00-26": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A19",
+      "Nim": "Input Nim Baru",
+      "UID": "9E37D805",
+      "Waktu": "2025-07-29_11-00-26"
+    },
+    "2025-07-29_11-00-36": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A19",
+      "Nim": "Input Nim Baru",
+      "UID": "9E37D805",
+      "Waktu": "2025-07-29_11-00-36"
+    },
+    "2025-07-29_11-03-52": {
+      "Angkatan": "ADMIN",
+      "NamaPengguna": "ADMIN",
+      "Nim": "ADMIN",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-29_11-03-52"
+    },
+    "2025-07-29_11-05-40": {
+      "Angkatan": "ADMIN",
+      "NamaPengguna": "ADMIN",
+      "Nim": "ADMIN",
+      "UID": "7341DD2C",
+      "Waktu": "2025-07-29_11-05-40"
+    },
+    "2025-07-29_11-06-21": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "E51BD805",
+      "Waktu": "2025-07-29_11-06-21"
+    },
+    "2025-07-29_11-06-33": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A21",
+      "Nim": "Input Nim Baru",
+      "UID": "A589D805",
+      "Waktu": "2025-07-29_11-06-33"
+    },
+    "2025-07-29_11-06-43": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "E51BD805",
+      "Waktu": "2025-07-29_11-06-43"
+    },
+    "2025-07-29_11-10-28": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "E51BD805",
+      "Waktu": "2025-07-29_11-10-28"
+    },
+    "2025-07-29_11-10-39": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "E51BD805",
+      "Waktu": "2025-07-29_11-10-39"
+    },
+    "2025-07-29_11-47-44": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "E51BD805",
+      "Waktu": "2025-07-29_11-47-44"
+    },
+    "2025-07-29_11-48-08": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "E51BD805",
+      "Waktu": "2025-07-29_11-48-08"
+    },
+    "2025-07-29_11-48-58": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A22",
+      "Nim": "Input Nim Baru",
+      "UID": "A149D805",
+      "Waktu": "2025-07-29_11-48-58"
+    },
+    "2025-07-29_11-49-07": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A22",
+      "Nim": "Input Nim Baru",
+      "UID": "A149D805",
+      "Waktu": "2025-07-29_11-49-07"
+    },
+    "2025-07-29_11-51-10": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A22",
+      "Nim": "Input Nim Baru",
+      "UID": "A149D805",
+      "Waktu": "2025-07-29_11-51-10"
+    },
+    "2025-07-29_11-51-27": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A22",
+      "Nim": "Input Nim Baru",
+      "UID": "A149D805",
+      "Waktu": "2025-07-29_11-51-27"
+    },
+    "2025-07-29_11-53-10": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A22",
+      "Nim": "Input Nim Baru",
+      "UID": "A149D805",
+      "Waktu": "2025-07-29_11-53-10"
+    },
+    "2025-07-29_12-02-28": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A22",
+      "Nim": "Input Nim Baru",
+      "UID": "A149D805",
+      "Waktu": "2025-07-29_12-02-28"
+    },
+    "2025-07-29_12-02-41": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A22",
+      "Nim": "Input Nim Baru",
+      "UID": "A149D805",
+      "Waktu": "2025-07-29_12-02-41"
+    },
+    "2025-07-30_15-09-56": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "A25",
+      "Nim": "Input Nim Baru",
+      "UID": "4ED7D805",
+      "Waktu": "2025-07-30_15-09-56"
+    },
+    "2025-07-30_15-19-50": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-07-30_15-19-50"
+    },
+    "2025-07-30_15-21-06": {
+      "Angkatan": "-",
+      "NamaPengguna": "Murhadi",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-07-30_15-21-06"
+    },
+    "2025-07-30_15-24-24": {
+      "Angkatan": "-",
+      "NamaPengguna": "111111111",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-07-30_15-24-24"
+    },
+    "2025-08-01_11-55-13": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-01_11-55-13"
+    },
+    "2025-08-01_13-13-11": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-01_13-13-11"
+    },
+    "2025-08-01_13-49-51": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-01_13-49-51"
+    },
+    "2025-08-01_14-09-11": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-01_14-09-11"
+    },
+    "2025-08-01_14-18-39": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-01_14-18-39"
+    },
+    "2025-08-01_14-21-46": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-01_14-21-46"
+    },
+    "2025-08-01_14-22-03": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "2",
+      "Nim": "Input Nim Baru",
+      "UID": "ACFCDA05",
+      "Waktu": "2025-08-01_14-22-03"
+    },
+    "2025-08-01_14-23-43": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-01_14-23-43"
+    },
+    "2025-08-01_14-28-10": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-01_14-28-10"
+    },
+    "2025-08-01_14-32-47": {
+      "Angkatan": "Input Tahun Angkatan",
+      "NamaPengguna": "1",
+      "Nim": "Input Nim Baru",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-01_14-32-47"
+    },
+    "2025-08-04_13-18-36": {
+      "Angkatan": "-",
+      "NamaPengguna": "pak mur",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-04_13-18-36"
+    },
+    "2025-08-04_13-18-47": {
+      "Angkatan": "ADMIN",
+      "NamaPengguna": "ADMIN",
+      "Nim": "ADMIN",
+      "UID": "8F8ECE1F",
+      "Waktu": "2025-08-04_13-18-47"
+    },
+    "2025-08-04_13-24-20": {
+      "Angkatan": "ADMIN",
+      "NamaPengguna": "ADMIN",
+      "Nim": "ADMIN",
+      "UID": "8F8ECE1F",
+      "Waktu": "2025-08-04_13-24-20"
+    },
+    "2025-08-04_13-24-32": {
+      "Angkatan": "ADMIN",
+      "NamaPengguna": "ADMIN",
+      "Nim": "ADMIN",
+      "UID": "8F8ECE1F",
+      "Waktu": "2025-08-04_13-24-32"
+    },
+    "2025-08-04_13-27-21": {
+      "Angkatan": "-",
+      "NamaPengguna": "P whju",
+      "Nim": "-",
+      "UID": "ACFCDA05",
+      "Waktu": "2025-08-04_13-27-21"
+    },
+    "2025-08-04_13-27-31": {
+      "Angkatan": "-",
+      "NamaPengguna": "P whju",
+      "Nim": "-",
+      "UID": "ACFCDA05",
+      "Waktu": "2025-08-04_13-27-31"
+    },
+    "2025-08-04_13-34-34": {
+      "Angkatan": "-",
+      "NamaPengguna": "pak mur",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-04_13-34-34"
+    },
+    "2025-08-04_13-44-41": {
+      "Angkatan": "2022",
+      "NamaPengguna": "ALHAMBRA F",
+      "Nim": "222520090",
+      "UID": "6DACDB05",
+      "Waktu": "2025-08-04_13-44-41"
+    },
+    "2025-08-04_13-45-17": {
+      "Angkatan": "2022",
+      "NamaPengguna": "ALHAMBRA F",
+      "Nim": "222520090",
+      "UID": "6DACDB05",
+      "Waktu": "2025-08-04_13-45-17"
+    },
+    "2025-08-04_13-45-50": {
+      "Angkatan": "2022",
+      "NamaPengguna": "ALHAMBRA F",
+      "Nim": "222520090",
+      "UID": "6DACDB05",
+      "Waktu": "2025-08-04_13-45-50"
+    },
+    "2025-08-04_13-45-59": {
+      "Angkatan": "2022",
+      "NamaPengguna": "ALHAMBRA F",
+      "Nim": "222520090",
+      "UID": "6DACDB05",
+      "Waktu": "2025-08-04_13-45-59"
+    },
+    "2025-08-04_13-49-57": {
+      "Angkatan": "2022",
+      "NamaPengguna": "ALHAMBRA F",
+      "Nim": "222520090",
+      "UID": "6DACDB05",
+      "Waktu": "2025-08-04_13-49-57"
+    },
+    "2025-08-04_14-20-55": {
+      "Angkatan": "2022",
+      "NamaPengguna": "ALHAMBRA F",
+      "Nim": "222520090",
+      "UID": "6DACDB05",
+      "Waktu": "2025-08-04_14-20-55"
+    },
+    "2025-08-04_14-21-14": {
+      "Angkatan": "2022",
+      "NamaPengguna": "ALHAMBRA F",
+      "Nim": "222520090",
+      "UID": "6DACDB05",
+      "Waktu": "2025-08-04_14-21-14"
+    },
+    "2025-08-05_10-36-52": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Murhadi",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-05_10-36-52"
+    },
+    "2025-08-05_10-37-04": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Wahju. T. S.",
+      "Nim": "-",
+      "UID": "ACFCDA05",
+      "Waktu": "2025-08-05_10-37-04"
+    },
+    "2025-08-05_10-37-15": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Ike Yunia. P",
+      "Nim": "-",
+      "UID": "8947DA05",
+      "Waktu": "2025-08-05_10-37-15"
+    },
+    "2025-08-05_10-37-25": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Dewi C.",
+      "Nim": "-",
+      "UID": "9B49DA05",
+      "Waktu": "2025-08-05_10-37-25"
+    },
+    "2025-08-05_10-37-37": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Hanifatus S.",
+      "Nim": "-",
+      "UID": "4AFBD805",
+      "Waktu": "2025-08-05_10-37-37"
+    },
+    "2025-08-05_11-19-16": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Hanifatus S.",
+      "Nim": "-",
+      "UID": "4AFBD805",
+      "Waktu": "2025-08-05_11-19-16"
+    },
+    "2025-08-05_11-19-26": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Hanifatus S.",
+      "Nim": "-",
+      "UID": "4AFBD805",
+      "Waktu": "2025-08-05_11-19-26"
+    },
+    "2025-08-05_11-20-00": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Hanifatus S.",
+      "Nim": "-",
+      "UID": "4AFBD805",
+      "Waktu": "2025-08-05_11-20-00"
+    },
+    "2025-08-05_11-20-15": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Hanifatus S.",
+      "Nim": "-",
+      "UID": "4AFBD805",
+      "Waktu": "2025-08-05_11-20-15"
+    },
+    "2025-08-05_11-20-25": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Hanifatus S.",
+      "Nim": "-",
+      "UID": "4AFBD805",
+      "Waktu": "2025-08-05_11-20-25"
+    },
+    "2025-08-05_13-21-21": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Dewi C.",
+      "Nim": "-",
+      "UID": "9B49DA05",
+      "Waktu": "2025-08-05_13-21-21"
+    },
+    "2025-08-05_13-21-31": {
+      "Angkatan": "-",
+      "NamaPengguna": "ADMIN",
+      "Nim": "-",
+      "UID": "8F8ECE1F",
+      "Waktu": "2025-08-05_13-21-31"
+    },
+    "2025-08-05_13-23-33": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Dewi C.",
+      "Nim": "-",
+      "UID": "9B49DA05",
+      "Waktu": "2025-08-05_13-23-33"
+    },
+    "2025-08-05_13-23-48": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Dewi C.",
+      "Nim": "-",
+      "UID": "9B49DA05",
+      "Waktu": "2025-08-05_13-23-48"
+    },
+    "2025-08-05_13-24-00": {
+      "Angkatan": "-",
+      "NamaPengguna": "ADMIN",
+      "Nim": "-",
+      "UID": "8F8ECE1F",
+      "Waktu": "2025-08-05_13-24-00"
+    },
+    "2025-08-05_13-24-08": {
+      "Angkatan": "-",
+      "NamaPengguna": "ADMIN",
+      "Nim": "-",
+      "UID": "8F8ECE1F",
+      "Waktu": "2025-08-05_13-24-08"
+    },
+    "2025-08-05_13-29-34": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Dewi C.",
+      "Nim": "-",
+      "UID": "9B49DA05",
+      "Waktu": "2025-08-05_13-29-34"
+    },
+    "2025-08-05_13-29-51": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Dewi C.",
+      "Nim": "-",
+      "UID": "9B49DA05",
+      "Waktu": "2025-08-05_13-29-51"
+    },
+    "2025-08-07_13-42-01": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Murhadi",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-07_13-42-01"
+    },
+    "2025-08-07_14-44-31": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Murhadi",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-07_14-44-31"
+    },
+    "2025-08-07_14-44-41": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Murhadi",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-07_14-44-41"
+    },
+    "2025-08-07_14-44-59": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Murhadi",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-07_14-44-59"
+    },
+    "2025-08-07_14-45-38": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Murhadi",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-07_14-45-38"
+    },
+    "2025-08-07_14-45-47": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Murhadi",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-07_14-45-47"
+    },
+    "2025-08-07_14-47-01": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Murhadi",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-07_14-47-01"
+    },
+    "2025-08-07_14-53-30": {
+      "Angkatan": "-",
+      "NamaPengguna": "pak murhadi kartu",
+      "Nim": "-",
+      "UID": "045A1D0AF55F80",
+      "Waktu": "2025-08-07_14-53-30"
+    },
+    "2025-08-07_15-08-20": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Ike Yunia. P",
+      "Nim": "-",
+      "UID": "8947DA05",
+      "Waktu": "2025-08-07_15-08-20"
+    },
+    "2025-08-07_15-09-19": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Ike Yunia. P",
+      "Nim": "-",
+      "UID": "8947DA05",
+      "Waktu": "2025-08-07_15-09-19"
+    },
+    "2025-08-07_15-09-43": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Ike Yunia. P",
+      "Nim": "-",
+      "UID": "8947DA05",
+      "Waktu": "2025-08-07_15-09-43"
+    },
+    "2025-08-07_15-10-14": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Ike Yunia. P",
+      "Nim": "-",
+      "UID": "8947DA05",
+      "Waktu": "2025-08-07_15-10-14"
+    },
+    "2025-08-07_15-10-23": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Ike Yunia. P",
+      "Nim": "-",
+      "UID": "8947DA05",
+      "Waktu": "2025-08-07_15-10-23"
+    },
+    "2025-08-07_15-11-06": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Ike Yunia. P",
+      "Nim": "-",
+      "UID": "8947DA05",
+      "Waktu": "2025-08-07_15-11-06"
+    },
+    "2025-08-15_08-32-28": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Wahju. T. S.",
+      "Nim": "-",
+      "UID": "ACFCDA05",
+      "Waktu": "2025-08-15_08-32-28"
+    },
+    "2025-08-15_08-32-57": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Wahju. T. S.",
+      "Nim": "-",
+      "UID": "ACFCDA05",
+      "Waktu": "2025-08-15_08-32-57"
+    },
+    "2025-08-15_08-33-06": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Wahju. T. S.",
+      "Nim": "-",
+      "UID": "ACFCDA05",
+      "Waktu": "2025-08-15_08-33-06"
+    },
+    "2025-08-22_10-45-42": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Ike Yunia. P",
+      "Nim": "-",
+      "UID": "8947DA05",
+      "Waktu": "2025-08-22_10-45-42"
+    },
+    "2025-08-22_10-46-02": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Murhadi",
+      "Nim": "-",
+      "UID": "4A0C6E05",
+      "Waktu": "2025-08-22_10-46-02"
+    },
+    "2025-08-22_10-46-32": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Dewi C.",
+      "Nim": "-",
+      "UID": "9B49DA05",
+      "Waktu": "2025-08-22_10-46-32"
+    },
+    "2025-08-22_10-46-46": {
+      "Angkatan": "-",
+      "NamaPengguna": "Ibu Hanifatus S.",
+      "Nim": "-",
+      "UID": "4AFBD805",
+      "Waktu": "2025-08-22_10-46-46"
+    },
+    "2025-08-22_10-46-55": {
+      "Angkatan": "-",
+      "NamaPengguna": "Bp. Wahju. T. S.",
+      "Nim": "-",
+      "UID": "ACFCDA05",
+      "Waktu": "2025-08-22_10-46-55"
+    },
+    "2025-08-22_10-47-06": {
+      "Angkatan": "2022",
+      "NamaPengguna": "Alhambra F.",
+      "Nim": "222520090",
+      "UID": "6DACDB05",
+      "Waktu": "2025-08-22_10-47-06"
+    },
+    "2025-08-22_10-47-15": {
+      "Angkatan": "2023",
+      "NamaPengguna": "S. A. Radifa",
+      "Nim": "232520002",
+      "UID": "23FBD805",
+      "Waktu": "2025-08-22_10-47-15"
+    },
+    "2025-08-22_10-47-25": {
+      "Angkatan": "2024",
+      "NamaPengguna": "R. S. Ersananda",
+      "Nim": "242520086",
+      "UID": "B2EAD705",
+      "Waktu": "2025-08-22_10-47-25"
+    },
+    "2025-08-22_10-47-34": {
+      "Angkatan": "2023",
+      "NamaPengguna": "Ratri K.",
+      "Nim": "232520048",
+      "UID": "9DBFDA05",
+      "Waktu": "2025-08-22_10-47-34"
+    },
+    "2025-08-22_10-47-44": {
+      "Angkatan": "2024",
+      "NamaPengguna": "F. A. Maulana",
+      "Nim": "242520126",
+      "UID": "FCA5D705",
+      "Waktu": "2025-08-22_10-47-44"
+    },
+    "2025-08-22_10-48-04": {
+      "Angkatan": "2022",
+      "NamaPengguna": "Puji Pangestu",
+      "Nim": "222520082",
+      "UID": "8E04D705",
+      "Waktu": "2025-08-22_10-48-04"
+    },
+    "2025-08-22_10-48-49": {
+      "Angkatan": "2022",
+      "NamaPengguna": "Puji Pangestu",
+      "Nim": "222520082",
+      "UID": "8E04D705",
+      "Waktu": "2025-08-22_10-48-49"
+    },
+    "2025-08-22_10-49-03": {
+      "Angkatan": "2023",
+      "NamaPengguna": "F. Nurrohmah",
+      "Nim": "232520053",
+      "UID": "5602D805",
+      "Waktu": "2025-08-22_10-49-03"
+    },
+    "2025-08-22_10-49-57": {
+      "Angkatan": "2023",
+      "NamaPengguna": "F. Nurrohmah",
+      "Nim": "232520053",
+      "UID": "5602D805",
+      "Waktu": "2025-08-22_10-49-57"
+    },
+    "2025-08-22_11-34-13": {
+      "Angkatan": "2022",
+      "NamaPengguna": "Puji Pangestu",
+      "Nim": "222520082",
+      "UID": "8E04D705",
+      "Waktu": "2025-08-22_11-34-13"
+    },
+    "2025-08-22_13-16-33": {
+      "Angkatan": "2021",
+      "NamaPengguna": "Cholis",
+      "Nim": "212520022",
+      "UID": "0E28DC05",
+      "Waktu": "2025-08-22_13-16-33"
+    }
+  }
+}
