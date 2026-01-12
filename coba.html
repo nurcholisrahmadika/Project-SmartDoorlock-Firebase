@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+
+    <!-- Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-database-compat.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="coba.css">
+</head>
+
+<body>
+    <div class="login-container" id="loginContainer">
+        <h2>Login Admin</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <div class="dashboard" id="dashboard" style="display: none;">
+
+        <div class="sidebar">
+            <h1 class="menu">Teknologi Informasi</h1>
+            <button id="btnHome" onclick="showTable('homeContainer', 'btnHome')">Dashboard</button>
+            <button id="btnUserList" onclick="showTable('userTableContainer', 'btnUserList')">Daftar Pengguna</button>
+            <button id="btnAccessHistory" onclick="showTable('accessTableContainer', 'btnAccessHistory')">Riwayat
+                Akses</button>
+            <button class="logout" onclick="logout()">Logout</button>
+
+
+        </div>
+
+        <div class="dashboard-content">
+            <!-- Sembunyikan table-container saat awal login -->
+            <div class="table-container" id="tableContainer" style="display: none;">
+                <div id="homeContainer" style="display: none; text-align: center; padding: 20px;">
+    <h2 id="welcome-msg">Selamat datang di Dashboard Admin</h2>
+    <p style="margin-top: 10px;">Silakan pilih menu di samping untuk mengelola data pengguna atau melihat riwayat akses.</p>
+
+    <!-- Waktu realtime -->
+    <p id="datetime" style="margin-top: 20px; font-weight: bold;"></p>
+
+    <!-- Statistik sederhana -->
+    <div style="display: flex; justify-content: center; gap: 20px; margin-top: 30px; flex-wrap: wrap;">
+        <div class="card">
+            <h4>Total Pengguna</h4>
+            <p id="totalUsers">0</p>
+        </div>
+        <div class="card">
+            <h4>Akses Hari Ini</h4>
+            <p id="accessToday">0</p>
+        </div>
+        <div class="card">
+            <h4>Total Akses</h4>
+            <p id="totalAccess">0</p>
+        </div>
+    </div>
+
+    <!-- Riwayat akses terbaru -->
+    <div ">
+        <h3>Riwayat Akses Terbaru</h3>
+        <ul id="recentAccessList" style="list-style: none;padding: 0px;"></ul>
+    </div>
+</div>
+
+
+                <div id="userTableContainer" style="display: none;">
+
+                    <div class="search-container">
+                        <div class="total">
+                            <p>Jumlah Pengguna = <span id="totalUserstable" class="statValue">0</span></p>
+                            <!-- <div id="totalUsers" class="statItem"></div> -->
+                        </div>
+                        <input type="text" id="searchInput" placeholder="Cari berdasarkan nama">
+                    </div>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>UID</th>
+                                <th>Nama Pengguna</th>
+                                <th>NIM</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="userTable"></tbody>
+                    </table>
+                    <div id="userPaginationControls" style="margin-top: 10px; text-align: right;">
+                        <button onclick="prevUserPage()">Sebelumnya</button>
+                        <span id="userPageInfo" style="margin: 0 10px;">Halaman 1</span>
+                        <button onclick="nextUserPage()">Selanjutnya</button>
+                    </div>
+                </div>
+
+                <div id="accessTableContainer" style="display: none;">
+
+                    <div class="search-container">
+                        <div class="total">
+
+                            <p>Akses Hari Ini = <span id="accessTodaytable" class="statValue">0</span></p>
+                            </p>
+                        </div>
+
+
+
+                        <input type="text" id="searchAccessInput" placeholder="Cari berdasarkan nama">
+
+                    </div>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Waktu</th>
+                                <th>Nama Pengguna</th>
+                                <th>UID</th>
+                                <th>NIM</th>
+                            </tr>
+                        </thead>
+                        <tbody id="accessTable"></tbody>
+                    </table>
+                    <div id="paginationControls" style="margin-top: 10px; text-align: right;">
+                        <button onclick="prevPage()">Sebelumnya</button>
+                        <span id="pageInfo" style="margin: 0 10px;">Halaman 1</span>
+                        <button onclick="nextPage()">Selanjutnya</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="coba.js"></script>
+</body>
+
+</html>
